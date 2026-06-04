@@ -118,7 +118,7 @@ branches ──< employees
 ## Author
 
 **Fadi**
-SQL Developer | Database Design | Data Analysis
+SQL Developer | Database Design
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black)](https://github.com)
